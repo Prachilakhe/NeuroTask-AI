@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NeuroTask Dashboard</title>
+  <link rel="stylesheet" href="./css/analytics.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo"><i class="fas fa-bars"></i> NeuroTask</div>
+      <div class="user-actions">
+        <i class="far fa-bell"></i>
+        <img src="https://i.pravatar.cc/40" alt="User" class="avatar" />
+      </div>
+    </header>
+
+    <section class="smart-notifications">
+      <h2>Smart Notifications</h2>
+      <div class="notification-option">
+        <label>Email Notifications</label>
+        <label class="switch">
+          <input type="checkbox" id="email-toggle" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="notification-option">
+        <label>Push Notifications</label>
+        <label class="switch">
+          <input type="checkbox" id="push-toggle" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="ai-box">
+        <div class="ai-header">
+          <span>AI Behavior Analysis</span>
+          <i class="fas fa-certificate ai-badge"> AI-Powered</i>
+        </div>
+        <ul>
+          <li><span class="dot yellow"></span> Earlier reminders for frequently delayed tasks</li>
+          <li><span class="dot green"></span> Optimized timing for quick completers</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="analytics-dashboard">
+      <h2>Analytics Dashboard</h2>
+      <div class="dashboard-box">
+        <div id="status-summary" class="task-status">
+          <p>Task Completion Status</p>
+          <div class="circle-chart">
+            <div class="circle completed"></div>
+            <div class="circle pending"></div>
+          </div>
+          <div class="labels">
+            <p><span class="dot blue"></span> Completed (78%)</p>
+            <p><span class="dot gray"></span> Pending (22%)</p>
+          </div>
+        </div>
+
+        <div id="ai-productivity-score" style="margin-top: 1em; font-weight: bold; font-size: 1.2em; color: #2c3e50;">
+          AI Productivity Score: Loading...
+        </div>
+
+        <div class="productivity-trend">
+          <div class="header">
+            <p>30-Day Productivity Trend</p>
+            <button id="export-csv-btn" class="export-btn"><i class="fas fa-download"></i> Export CSV</button>
+          </div>
+          <div id="weekly-chart" class="bar-chart">
+            <div class="bar" style="height: 40%"><span>Mon</span></div>
+            <div class="bar" style="height: 60%"><span>Tue</span></div>
+            <div class="bar" style="height: 30%"><span>Wed</span></div>
+            <div class="bar" style="height: 70%"><span>Thu</span></div>
+            <div class="bar" style="height: 50%"><span>Fri</span></div>
+            <div class="bar" style="height: 60%"><span>Sat</span></div>
+            <div class="bar" style="height: 50%"><span>Sun</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="analytics-report">
+         <h3>Productivity Report</h3>
+         <table class="analytics-table" id="analytics-report-table">
+           <thead>
+             <tr>
+               <th>Day</th>
+               <th>Completed Tasks</th>
+               <th>Pending Tasks</th>
+               <th>Overdue Tasks</th>
+             </tr>
+           </thead>
+           <tbody>
+             <!-- Populated via JS -->
+           </tbody>
+         </table>
+       </div>
+
+    </section>
+  </div>
+  <script src="./js/analytics.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login | NeuroTask</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="container">
+    <!-- Left Section -->
+    <div class="left-pane">
+      <h1>Welcome to <span>NeuroTask</span></h1>
+      <p>Your intelligent task management solution powered by AI to boost your productivity.</p>
+
+      <div class="feature-boxes">
+        <div class="feature">
+          <img src="https://img.icons8.com/ios/50/ffffff/artificial-intelligence.png" />
+          <h3>AI Prioritization</h3>
+          <p>Smart task prioritization based on your work patterns</p>
+        </div>
+        <div class="feature">
+          <img src="https://img.icons8.com/ios/50/ffffff/alarm.png" />
+          <h3>Smart Reminders</h3>
+          <p>Personalized notifications that adapt to your schedule</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Section -->
+    <div class="right-pane">
+      <div class="form-container">
+        <form id="loginForm" class="login-form">
+          <img src="https://img.icons8.com/ios-filled/50/4B00E0/task.png" style="height: 40px; margin-bottom: 20px;" />
+          <h2>Log in to your account</h2>
+          <p>Welcome back! Please enter your details</p>
+
+          <label>Email address</label>
+          <input type="email" placeholder="Enter your email" name="email" required />
+
+          <label>Password</label>
+          <input type="password" placeholder="Enter your password" name="password" required />
+
+          <div class="form-options">
+            <label><input type="checkbox" /> Remember me</label>
+            <a href="#">Forgot password?</a>
+          </div>
+
+          <button type="submit">Log in</button>
+
+          <div class="or">Or continue with</div>
+
+          <div class="social-buttons">
+            <button type="button" class="google">Google</button>
+            <button type="button" class="github">GitHub</button>
+          </div>
+
+          <p class="signup">Don’t have an account? <a href="signup.html">Sign up</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
